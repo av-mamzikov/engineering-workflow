@@ -15,6 +15,8 @@ Check specific scenarios and exceptions against the general requirements. Report
 
 Look for unnecessary scope as well as missing work. If a proposed element looks excessive, name it and check what would fail if it were removed or replaced with an existing mechanism. Recommend the simpler option when it preserves the requested outcome, approved decisions, project constraints, and required verification. Apply the same test before asking the author to add anything during review.
 
+During design review, or plan review when the plan selects the approach, have the independent reviewer verify the choice against the actual code. Check the relevant implementation, callers, and tests for coverage of the agreed scenarios and compatibility with existing uses. For a proposed new mechanism, verify the stated obstacle to reuse or extension. If the author found no candidate, check the most likely location for that behavior. Flag an unsupported choice before approval and cite the code or missing evidence that could change the decision.
+
 For an OpenSpec change, use the same review and correction process for each artifact.
 
 - **Proposal and capability deltas.** Check that the acceptance scenarios cover the proposed outcome and boundaries, including relevant exceptions and compatibility guarantees. Surface unresolved product decisions for the decision owner.
