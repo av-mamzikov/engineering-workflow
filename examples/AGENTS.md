@@ -20,4 +20,4 @@ When the user requests `$graphify`, read and follow the installed Graphify skill
 
 ## Authorization
 
-An explicit full-cycle OpenSpec request includes a local commit of the reviewed change before implementation and a final local commit after verification, sync, and archive. Honor narrower instructions. Pushes, publication, and other external actions require separate authorization.
+A request to implement a plan includes a local commit after each completed and verified task. Closely related items that deliver one verifiable result may share a commit. A full-cycle OpenSpec request also includes a local commit of the reviewed change before implementation and a final local commit after verification, sync, and archive. Honor narrower instructions. Pushes, publication, and other external actions require separate authorization.

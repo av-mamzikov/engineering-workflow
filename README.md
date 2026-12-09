@@ -12,9 +12,9 @@ Choose the endpoint that matches the request.
 | --- | --- |
 | Work through the requirements | `engineering-requirements` returns reviewed requirements, acceptance scenarios, and approval status. |
 | Design an OpenSpec change | `engineering-change-planning` takes the proposal through requirements, UI/API/architecture design, and independent review of `tasks.md`. |
-| Complete the task end to end | `engineering-workflow` coordinates planning, the two local commits, implementation, verification, and closure. |
+| Complete the task end to end | `engineering-workflow` coordinates planning, implementation with local task commits, verification, and closure. |
 
-The first commit records the reviewed OpenSpec change before implementation. Failed checks or substantiated review findings send the work back for correction and independent re-review as applicable. Once verification passes, the coordinator syncs the specifications, archives the change, and makes the final commit with the implementation, tests, and archived change. [Full OpenSpec cycle](skills/engineering-workflow/SKILL.md#full-openspec-cycle)
+The first commit records the reviewed OpenSpec change. During implementation, each completed task gets a local commit once its checks pass. Closely related plan items can share a commit when they deliver one verifiable result. Independent review covers the cumulative changes since the planning commit. After verification and any corrections, the final commit records the synced specifications and archived change. [Full OpenSpec cycle](skills/engineering-workflow/SKILL.md#full-openspec-cycle)
 
 In interactive mode, the user resolves material questions and approves the requirements and design. An autonomous full-cycle request delegates those in-scope decisions to the coordinator. Both modes require the same reviews and verification. [Six planning stages](skills/engineering-change-planning/SKILL.md#six-stages)
 
