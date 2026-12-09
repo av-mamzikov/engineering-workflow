@@ -64,9 +64,15 @@ For every commit, inspect the index and working tree. Include only changes belon
 
 ## Verify changes before completion
 
-During implementation and after fixes, run tests for the affected behavior and check the applicable acceptance scenarios. Before declaring a code change complete, run the project's full test suite on the final changed state. Use the full suite of an affected independent component instead only when the project has an established verification boundary for that component and the change stays within it. Apply this completion requirement regardless of the selected skill or execution mode, including when `ce-work` returns implementation to a caller; the main agent owns final verification.
+During implementation and after fixes, run tests for the affected behavior and check the applicable acceptance scenarios. Before declaring a code change complete, the main agent must run both automated and manual checks on the final changed state. This applies in every execution mode, including when a specialist skill returns the work.
 
-If the required full run cannot be completed, report why, which checks ran and their results, and the remaining verification gap. Passing selected tests does not establish that the full suite passed; do not declare verification complete while required checks remain unrun or failing.
+Run the project's full automated test suite. Use the full automated suite of an independent component only when the project has an established verification boundary for that component and the change stays within it.
+
+1. **Identify related features.** Trace the change through its callers, shared components or data, and the workflows that depend on them. List each feature whose behavior could change and the expected outcome to check for regressions.
+2. **Run the full manual acceptance suite.** Execute every case in the project's manual test suite and the agreed acceptance checklist through the running system's normal entry points. Add cases for changed behavior and the related features identified above wherever the checklist has gaps. If the project has no manual suite, derive the cases from the acceptance scenarios and the affected workflows. Verify the observable result of each case.
+3. **Include covered workflows in the manual run.** For every changed or related workflow covered by automated tests, perform at least a live smoke check of its main action and observable outcome. A case from the full manual run can satisfy this check. For behavior missing automated coverage, exercise the applicable acceptance scenarios, including relevant boundary and failure cases. When using `ce-test-browser`, include these interactions even when its default coverage rules would skip them.
+
+Report the automated suite result, the related features checked, and the observed result of each manual case, including smoke checks. Keep acceptance open while any required check fails or remains unrun. Identify each failure or blocker and the verification still outstanding.
 
 For documentation-only changes, run the applicable documentation checks. Report actual results and material limitations.
 
