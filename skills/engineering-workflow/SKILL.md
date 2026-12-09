@@ -43,6 +43,12 @@ Use interactive mode unless the user requests autonomous work. Carry the request
 
 A request for the full OpenSpec cycle in either mode authorizes its two local commits, sync, and archive. An explicitly narrower endpoint or Git restriction takes precedence over the sequence below. Requirements-only and planning-only requests end at their handoff unless the user also asks to commit. Pushes, PRs, and publication require their own authorization.
 
+## Keep implementation within the agreed scope
+
+Before exploring or building additional product behavior, ask yourself “Which agreed user requirement or governing project rule would go unmet without this behavior?” Use the user's original request, agreed clarifications, and the decisions they delegated. If the agreed task can be completed without the addition and the user has not authorized it, leave it out and continue the task. Choose the technical steps needed to deliver and verify the agreed outcome autonomously within the project's rules and the user's permissions.
+
+Pass the original request or a readable link, agreed clarifications, delegated decisions, and this scope check to anyone implementing the work, including a worker invoked through `ce-work`.
+
 ## Full OpenSpec cycle
 
 1. **Design the change.** Hand the scope and mode to `engineering-change-planning`. Use its reviewed, validated change as the input to implementation. Reuse current review and approval evidence for an existing change.

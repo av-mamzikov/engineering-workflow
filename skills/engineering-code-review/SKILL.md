@@ -9,13 +9,17 @@ Apply after any implementation that changes code, including small changes. Use t
 
 ## Give the reviewer evidence
 
-Provide the requirements and acceptance scenarios, scope of changes, exact files or diff to review, relevant project guidance, and verification results, including failures and unrun checks. Require the reviewer to inspect the actual updated changes and report findings with file references and concrete consequences.
+Give the reviewer the user's original request. Quote it directly or link to a readable source containing it. Include subsequent agreed clarifications, applicable approved requirements, and the decisions the user delegated. Supply the implementation plan or summary separately, along with acceptance scenarios, the exact files or diff, applicable project rules, and verification results, including failures and unrun checks. Require the reviewer to inspect the actual changes and support findings with file references and concrete consequences.
+
+Check that the diff delivers the agreed behavior. For each additional change in what users or callers can do or observe, ask “Which agreed user requirement or governing project rule would go unmet without this behavior?” Account for choices the user delegated and technical work needed to deliver and verify the request. Report any unsupported addition with its location, its observable effect, and the source that establishes the agreed scope.
 
 Stay within the authorized review scope. Committing, pushing, publishing, or changing unrelated files requires separate authorization. If the skill or a separate reviewer is unavailable, report the blocker and remaining review requirement; do not declare the affected implementation complete.
 
 ## Resolve and re-review
 
 The main agent evaluates each finding against requirements and evidence. In autonomous mode, it decides which findings to accept or reject within the authorized scope. Apply accepted fixes and rerun relevant checks. Record the rationale for disputed decisions and reopen rejected findings only when new evidence warrants it. If a fix requires changing a user-approved requirement or design decision, return that decision to the user.
+
+A confirmed expansion of product scope blocks completion even when `ce-code-review` labels it advisory (P3). Remove the addition introduced by this task and continue the agreed work. Keeping it requires separate, explicit user approval. Give the independent reviewer the corrected diff or the new approval and its scope for verification.
 
 Before declaring the code change complete, run the project's full test suite on the final changed state, including review fixes. A component's full suite is sufficient only when the project has an established verification boundary for that independent component and the change stays within it. Reuse a completed full run only if it covers that final state. If the required run cannot be completed, report the reason, checks actually run and their results, and the remaining verification gap. Passing selected tests does not establish that the full suite passed; do not declare verification complete while required checks remain unrun or failing.
 
