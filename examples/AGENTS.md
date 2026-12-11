@@ -6,6 +6,8 @@ For non-trivial engineering work, use `engineering-workflow` and applicable inst
 
 Before using OpenSpec or Graphify in a project, use `engineering-setup` to check and prepare the dependency needed for that operation. Reuse a still-valid readiness check from the current task. Installing this skill set does not initialize those tools in projects.
 
+In OpenSpec projects, start standalone investigations and debugging by reading the relevant main specifications and the documents for any associated active change. Then check the expected behavior against the code and tests.
+
 ## Git branch naming
 
 Use the branch name the user requests. Otherwise, take the task or issue ID from the request, current task, or plan. Preserve its spelling and case. Use the ID alone by default (e.g. `FPP-6315`), or `FPP-6315-short-description` when useful. Never invent an ID. Do not prepend `codex/`, `feat/`, `fix/`, or another prefix unless the user explicitly requests it. If no branch name was explicitly provided and the ID is missing or ambiguous, ask before creating a branch. Do not rename existing branches unless requested.
