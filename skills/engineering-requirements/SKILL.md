@@ -25,7 +25,7 @@ Read the installed `ce-brainstorm` instructions. If `ce-brainstorm` will write t
 
 ## Work from the evidence for each capability
 
-When the task already has requirements, use them as the starting draft. Check for gaps and conflicts against the governing requirements, specifications, and agreed decisions. Cite the conflicting statements when you report a conflict. Carry agreed decisions forward and reopen them only when new evidence reveals a material conflict.
+Keep the original request or a readable link with the requirements so reviewers and the coordinator can return to it. When the task already has requirements, use them as the starting draft. Check for gaps and conflicts against the governing requirements, specifications, and agreed decisions. Cite the conflicting statements when you report a conflict. Carry agreed decisions forward and reopen them only when new evidence reveals a material conflict.
 
 For **new behavior**, identify who needs it, what outcome matters, and what falls inside the first release. Include an adjacent feature only when the user asks for it or the requested outcome or a governing rule depends on it. For **changed behavior**, locate the applicable rules and scenarios. Describe the intended difference and retain relevant guarantees, including exceptions and compatibility constraints. A single change may contain both kinds of work.
 
@@ -37,7 +37,9 @@ Write requirements in terms of observable outcomes. Use concrete acceptance scen
 
 ## Review and hand off
 
-Run `engineering-spec-review` on the resulting documents. In OpenSpec, review the proposal and capability deltas together. Supply readable paths to the brief or decisions, governing rules, and the draft. For the first specification, use the available product sources and identify any missing authority. Follow that skill's correction and independent re-review rules. Schema validation alone does not establish review completion.
+Before review, compare the draft and acceptance scenarios with the original goal and each requested outcome and constraint. Fill omissions and record which agreed clarification or authorized decision changed or excluded an item. Flag unresolved gaps or contradictions for the decision owner before approval.
+
+Run `engineering-spec-review` on the resulting documents. In OpenSpec, review the proposal and capability deltas together. Supply the original request, agreed clarifications, decision evidence, governing rules, and the draft in a form the reviewer can read. For the first specification, use the available product sources and identify any missing authority. Follow that skill's correction and independent re-review rules. Schema validation alone does not establish review completion.
 
 Record the handoff with the requirements in the project’s existing structure. Give the document paths, review outcome, approval status and its basis, and any open decision with its effect on planning. Distinguish approval of a particular behavior from approval of the whole draft. Without evidence of approval, record it as pending. If a serious finding, missing review, or unresolved product decision blocks planning, identify the affected scope and report the blocker.
 

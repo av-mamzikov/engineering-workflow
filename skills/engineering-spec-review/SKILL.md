@@ -11,6 +11,8 @@ Use the installed `ce-doc-review` skill where applicable and read its `SKILL.md`
 
 Give reviewers readable paths to the documents being reviewed, applicable main specifications, general requirements, project guidance, and evidence of approved decisions. Require them to read these sources, not just a summary of the proposed changes. Distinguish proposals from agreed requirements and acceptance scenarios.
 
+For requirements review, have the independent reviewer read the original request and agreed clarifications. Check that the requirements and acceptance scenarios preserve the goal, each requested outcome, and each constraint as revised by authorized decisions. Flag omissions, distortions, and unsupported additions. Approval of a draft that omits an item does not by itself establish agreement to drop it.
+
 Check specific scenarios and exceptions against the general requirements. Report contradictions with references to both conflicting statements. Require explicit evidence that the exception was approved. If a governing source or approval evidence cannot be found, report the gap and its effect rather than inventing an exception.
 
 Look for unnecessary scope as well as missing work. If a proposed element looks excessive, name it and check what would fail if it were removed or replaced with an existing mechanism. Recommend the simpler option when it preserves the requested outcome, approved decisions, project constraints, and required verification. Apply the same test before asking the author to add anything during review.
